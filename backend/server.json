@@ -1,0 +1,10 @@
+{
+    "web":{
+        "restMappings":[
+            "/employees/*"
+        ],
+        "http":{
+            "port":"8090"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "datasources": {
+    "employeesDB": {
+      "class": "org.sqlite.JDBC",
+      "connectionString": "jdbc:sqlite:///C:/Users/hp/OneDrive/Desktop/Team-Directory/database/employees.db",
+      "type": "other"
+    }
+  }
+}
